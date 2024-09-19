@@ -2,7 +2,7 @@
 
 이 프로젝트는 기상청_지상(종관, ASOS) 일자료 조회서비스 API를 통해 과거 날씨 데이터를 불러온다. API를 사용해 보면 일단 정상적으로 응답이 수행되는 것처럼 보이지만, 몇 번의 요청이 진행되다 보면 불규칙적으로 응답이 실패해버리는 현상이 빈번하게 발생하였다.
 
-<img alt="" src=https://github.com/user-attachments/assets/8d1aa30f-0135-492b-9723-d2b2de12dc3b width=500>
+<img alt="" src=https://github.com/user-attachments/assets/8d1aa30f-0135-492b-9723-d2b2de12dc3b width=1000>
 
 ### 원인
 
